@@ -1,7 +1,15 @@
 {
   "permissions": {
-    "allow": [],
-    "ask": [],
-    "deny": []
+    "allow": [
+      "Bash(python -m pytest *)",
+      "PowerShell(python -m pytest *)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "PowerShell(git push *)"
+    ],
+    "deny": [
+      "Read(./.env)"
+    ]
   }
 }
