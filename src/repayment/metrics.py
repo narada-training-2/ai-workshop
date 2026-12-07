@@ -21,7 +21,7 @@ def outstanding_amount(installment: Installment, repayments: list[Repayment], as
 
 
 def is_paid(installment: Installment, repayments: list[Repayment], as_of: date) -> bool:
-    return paid_amount(installment, repayments, as_of) > 0
+    return outstanding_amount(installment, repayments, as_of) == 0
 
 
 def days_past_due(installment: Installment, repayments: list[Repayment], as_of: date) -> int:
