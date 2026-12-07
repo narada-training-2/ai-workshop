@@ -1,0 +1,45 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest *)",
+      "PowerShell(python -m pytest *)",
+      "mcp__atlassian__getAccessibleAtlassianResources",
+      "mcp__atlassian__getJiraIssue",
+      "mcp__atlassian__searchJiraIssuesUsingJql",
+      "mcp__atlassian__getConfluenceContent"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "PowerShell(git push *)",
+      "mcp__atlassian__addOrEditJiraIssueComment",
+      "mcp__atlassian__searchConfluence",
+      "mcp__atlassian__executeRead"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "mcp__atlassian__createJiraIssue",
+      "mcp__atlassian__editJiraIssue",
+      "mcp__atlassian__transitionJiraIssue",
+      "mcp__atlassian__executeWrite",
+      "mcp__atlassian__executeDestructive",
+      "mcp__atlassian__createConfluenceContent",
+      "mcp__atlassian__updateConfluenceContent"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.claude/hooks/stop_gate.py"
+            ],
+            "timeout": 90
+          }
+        ]
+      }
+    ]
+  }
+}
