@@ -1,0 +1,8 @@
+loan_id,overdue_installments,overdue_amount,max_days_past_due
+LN-007,3,750000,76
+LN-004,2,600000,46
+LN-005,1,750000,46
+LN-002,1,650000,15
+LN-003,1,900000,15
+LN-009,1,400000,15
+LN-010,1,450000,15

@@ -1,0 +1,8 @@
+# Pinned so that every laptop in every batch behaves the same.
+fastapi==0.165.0
+uvicorn==0.55.0
+pytest==9.2.0
+# Needed by FastAPI's TestClient. It replaces httpx, which now gives a deprecation warning.
+httpx2==2.16.2
+# Pinned: opentelemetry-api 1.46 and later gives a deprecation warning with this FastAPI version.
+opentelemetry-api==1.45.3

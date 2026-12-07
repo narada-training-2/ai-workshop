@@ -1,0 +1,13 @@
+loan_id,customer_ref,product
+LN-001,CUST-001,paylater
+LN-002,CUST-002,paylater
+LN-003,CUST-003,personal_loan
+LN-004,CUST-004,paylater
+LN-005,CUST-005,personal_loan
+LN-006,CUST-006,paylater
+LN-007,CUST-007,paylater
+LN-008,CUST-008,personal_loan
+LN-009,CUST-009,personal_loan
+LN-010,CUST-010,paylater
+LN-011,CUST-011,paylater
+LN-012,CUST-012,personal_loan
